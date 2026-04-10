@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Digital | Nama Siswa</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container animate-fade">
+        <section class="hero">
+            <div class="hero-text">
+                <h1>Halo, Saya <br><span>[Nama Siswa]</span></h1>
+                <p>Siswa Rekayasa Perangkat Lunak di SMK Multi Karya Medan. Berfokus pada pengembangan aplikasi yang fungsional dan antarmuka yang bersih.</p>
+                <a href="#kontak" class="btn">Mari Berdiskusi</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://ui-avatars.com/api/?name=Nama+Siswa&background=f8fafc&color=0f172a&size=320" alt="Foto Profil">
+            </div>
+        </section>
+
+        <h2 class="section-title">Keahlian Teknis</h2>
+        <div class="skills-container">
+            <span class="skill-badge">HTML5 & CSS3</span>
+            <span class="skill-badge">JavaScript Dasar</span>
+            <span class="skill-badge">Git & GitHub</span>
+            <span class="skill-badge">UI/UX Design</span>
+        </div>
+
+        <h2 class="section-title">Proyek Pilihan</h2>
+        
+        <div class="portfolio-grid" id="daftar-proyek">
+            </div>
+
+        <h2 id="kontak" class="section-title">Terhubung Bersama Saya</h2>
+        <div class="contact-links">
+            <a href="mailto:email.siswa@gmail.com">Email</a>
+            <a href="https://linkedin.com/in/namasiswa" target="_blank">LinkedIn</a>
+            <a href="https://github.com/namasiswa" target="_blank">GitHub</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 [Nama Siswa]. Didesain & dikembangkan oleh siswa SMK Multi Karya Medan.</p>
+    </footer>
+
+    <script src="data.js"></script>
+
+    <script>
+        const wadahProyek = document.getElementById('daftar-proyek');
+        let htmlCard = '';
+
+        // Melakukan perulangan (looping) pada setiap data di databaseProyek
+        for (const [id, data] of Object.entries(databaseProyek)) {
+            
+            // Mengambil 90 karakter pertama dari latar belakang sebagai deskripsi singkat
+            let deskripsiSingkat = data.latar.substring(0, 90) + "...";
+
+            // Membuat struktur HTML untuk setiap card
+            htmlCard += `
+                <div class="card">
+                    <img src="${data.gambar}" alt="${data.judul}">
+                    <div class="card-content">
+                        <h3>${data.judul}</h3>
+                        <p>${deskripsiSingkat}</p>
+                        <a href="detail.html?id=${id}" class="btn btn-outline" style="text-align: center; display: block; margin-top: 15px;">Lihat Detail Proyek</a>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Menyuntikkan HTML yang sudah jadi ke dalam wadah
+        wadahProyek.innerHTML = htmlCard;
+    </script>
+
+</body>
+</html>
