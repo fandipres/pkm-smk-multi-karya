@@ -37,21 +37,18 @@
     </div>
 
     <footer>
-        <p>&copy; 2026 [Nama Siswa].</p>
+        <p>&copy; 2026 [Nama Siswa]</p>
     </footer>
 
     <script src="data.js"></script>
 
     <script>
-        // Mengambil Parameter ID dari URL browser (?id=nama-proyek)
         const urlParams = new URLSearchParams(window.location.search);
         const proyekId = urlParams.get('id');
 
-        // Mencocokkan ID dengan 'databaseProyek' yang ada di file data.js
         if (proyekId && databaseProyek[proyekId]) {
             const data = databaseProyek[proyekId]; 
 
-            // Mengisi konten HTML dengan data dari objek
             document.getElementById('judul-proyek').innerText = data.judul;
             document.getElementById('gambar-proyek').src = data.gambar;
             document.getElementById('teks-latar').innerText = data.latar;
@@ -59,17 +56,14 @@
             document.getElementById('teks-pelajaran').innerText = data.pelajaran;
             document.getElementById('link-github').href = data.link;
 
-            // Membuat badge keahlian
             let badgeHTML = "";
             data.keahlian.forEach(function(skill) {
                 badgeHTML += `<span class="skill-badge">${skill}</span>`;
             });
             document.getElementById('badge-keahlian').innerHTML = badgeHTML;
             
-            // Ubah judul tab browser
             document.title = "Detail | " + data.judul;
         } else {
-            // Tampilan jika ID tidak valid
             document.getElementById('judul-proyek').innerText = "Proyek Tidak Ditemukan";
             document.getElementById('teks-latar').innerText = "Maaf, data proyek yang Anda cari tidak ada.";
         }

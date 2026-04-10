@@ -1,4 +1,3 @@
-/* --- TEMA ELEGAN (MINIMALIS) --- */
 :root {
     --bg-color: #fcfcfc;
     --text-main: #0f172a;
@@ -30,7 +29,6 @@ body {
     padding: 40px 0;
 }
 
-/* --- ANIMASI FADE IN --- */
 @keyframes fadeInUp {
     from { opacity: 0; transform: translateY(20px); }
     to { opacity: 1; transform: translateY(0); }
@@ -40,7 +38,6 @@ body {
     animation: fadeInUp 0.8s ease forwards;
 }
 
-/* --- KOMPONEN UMUM --- */
 .section-title {
     font-size: 2rem;
     font-weight: 600;
@@ -81,7 +78,6 @@ body {
     color: white;
 }
 
-/* --- HERO SECTION --- */
 .hero {
     display: flex;
     align-items: center;
@@ -96,7 +92,6 @@ body {
 .hero-text p { font-size: 1.15rem; color: var(--text-muted); margin-bottom: 30px; max-width: 500px; }
 .hero-image img { width: 320px; height: 320px; border-radius: 50%; object-fit: cover; box-shadow: 0 20px 40px rgba(0,0,0,0.08); border: 8px solid white; }
 
-/* --- SKILLS & CARDS --- */
 .skills-container { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-bottom: 60px; }
 .skill-badge { background: var(--card-bg); padding: 10px 20px; border-radius: 50px; border: 1px solid #e2e8f0; font-size: 0.95rem; font-weight: 500; transition: all 0.3s ease; }
 .skill-badge:hover { border-color: var(--accent-color); color: var(--accent-color); transform: translateY(-2px); }
@@ -109,20 +104,17 @@ body {
 .card-content h3 { font-size: 1.3rem; margin-bottom: 12px; }
 .card-content p { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 20px; flex-grow: 1; }
 
-/* --- DETAIL PROYEK PAGE --- */
 .project-header { text-align: center; margin-bottom: 50px; padding-top: 40px;}
 .project-header h1 { font-size: 2.5rem; margin-bottom: 15px; }
 .project-banner { width: 100%; height: 400px; object-fit: cover; border-radius: var(--border-radius); margin-bottom: 40px; box-shadow: 0 10px 30px rgba(0,0,0,0.05);}
 .project-body { max-width: 800px; margin: auto; font-size: 1.1rem; color: var(--text-muted); }
 .project-body h2 { color: var(--text-main); margin: 30px 0 15px; font-size: 1.5rem; }
 
-/* --- FOOTER --- */
 .contact-links { text-align: center; margin-bottom: 60px; }
 .contact-links a { color: var(--text-main); text-decoration: none; font-weight: 500; margin: 0 15px; transition: 0.3s; }
 .contact-links a:hover { color: var(--accent-color); }
 footer { text-align: center; padding: 40px 0; border-top: 1px solid #e2e8f0; color: var(--text-muted); font-size: 0.9rem; }
 
-/* --- RESPONSIVE --- */
 @media (max-width: 768px) {
     .hero { flex-direction: column-reverse; text-align: center; padding-top: 60px; }
     .hero-text h1 { font-size: 2.5rem; }
