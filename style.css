@@ -1,3 +1,8 @@
+/* ==========================================================================
+   TEMA: MODERN DEVELOPER (DARK NEON)
+   Disesuaikan untuk Portofolio Siswa RPL
+   ========================================================================== */
+
 :root {
     --bg-color: #0f172a;
     --text-main: #f8fafc;
@@ -17,6 +22,11 @@
     box-sizing: border-box;
     font-family: 'Inter', sans-serif;
     scroll-behavior: smooth;
+}
+
+/* --- PERBAIKAN BUG HORIZONTAL SCROLL --- */
+html, body {
+    overflow-x: hidden; 
 }
 
 html {
@@ -240,5 +250,5 @@ footer { text-align: center; padding: 40px 0; border-top: 1px solid var(--card-b
     .hero-text h1 { font-size: 2.5rem; }
     .hero-image img { width: 250px; height: 250px; }
     .project-banner { height: 250px; }
-    .section-alternate { padding: 40px 0; }
+    .section-alternate { padding: 40px 20px; }
 }
