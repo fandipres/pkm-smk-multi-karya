@@ -43,7 +43,7 @@
                 <p id="teks-pelajaran">Memuat data...</p>
 
                 <div style="text-align: center; margin-top: 50px;">
-                    <a id="link-github" href="#" target="_blank" class="btn">Lihat Kode di GitHub</a>
+                    <a id="demo" href="#" target="_blank" class="btn">Demo</a>
                 </div>
             </div>
         </div>
@@ -67,7 +67,7 @@
             document.getElementById('teks-latar').innerText = data.latar;
             document.getElementById('teks-tantangan').innerText = data.tantangan;
             document.getElementById('teks-pelajaran').innerText = data.pelajaran;
-            document.getElementById('link-github').href = data.link;
+            document.getElementById('demo').href = data.link;
 
             let badgeHTML = "";
             data.keahlian.forEach(function(skill) {
