@@ -3,11 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio Digital | Nama Siswa</title>
+    <title>Portofolio - [Nama Siswa]</title>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <nav class="navbar">
+        <a href="#" class="logo">[Nama Siswa]</a>
+        <div class="nav-links">
+            <a href="#keahlian">Keahlian</a>
+            <a href="#proyek">Proyek</a>
+            <a href="#kontak">Kontak</a>
+        </div>
+    </nav>
 
     <div class="container animate-fade">
         <section class="hero">
@@ -21,18 +31,21 @@
             </div>
         </section>
 
-        <h2 class="section-title">Keahlian Teknis</h2>
+        <h2 id="keahlian" class="section-title">Keahlian Teknis</h2>
         <div class="skills-container">
-            <span class="skill-badge">HTML5 & CSS3</span>
-            <span class="skill-badge">JavaScript Dasar</span>
-            <span class="skill-badge">Git & GitHub</span>
-            <span class="skill-badge">UI/UX Design</span>
+            <span class="skill-badge"><i class="devicon-html5-plain" style="color: #e34f26; margin-right: 5px;"></i> HTML5</span>
+            <span class="skill-badge"><i class="devicon-css3-plain" style="color: #1572b6; margin-right: 5px;"></i> CSS3</span>
+            <span class="skill-badge"><i class="devicon-javascript-plain" style="color: #f7df1e; margin-right: 5px;"></i> JavaScript Dasar</span>
+            <span class="skill-badge"><i class="devicon-github-original" style="margin-right: 5px;"></i> Git & GitHub</span>
+            <span class="skill-badge"><i class="devicon-figma-plain" style="color: #F24E1E; margin-right: 5px;"></i> UI/UX Design</span>
         </div>
 
-        <h2 class="section-title">Proyek Pilihan</h2>
-        
-        <div class="portfolio-grid" id="daftar-proyek">
-            </div>
+        <div class="section-alternate">
+            <h2 id="proyek" class="section-title" style="margin-top: 0;">Proyek Pilihan</h2>
+            
+            <div class="portfolio-grid" id="daftar-proyek">
+                </div>
+        </div>
 
         <h2 id="kontak" class="section-title">Terhubung Bersama Saya</h2>
         <div class="contact-links">
