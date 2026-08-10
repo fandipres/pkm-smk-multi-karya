@@ -1,1 +1,1 @@
-# pkm-smk-multi-karya
+This repo contains demo code used in various community service (PKM) activities by Fandi Presly Simamora, including coding workshops and digital literacy training for the community. The material is designed to be easy to follow for participants of different backgrounds, from beginners to those with some programming experience.
